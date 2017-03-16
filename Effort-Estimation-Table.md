@@ -1,5 +1,3 @@
-[Effort Estimation Table](https://raw.githubusercontent.com/Zainal17/CapstoneProject/master/Screen%20Shot%202017-03-16%20at%209.21.13%20AM.png)
-
 ![Effort Estimation Table](https://github.com/Zainal17/CapstoneProject/blob/master/Screen%20Shot%202017-03-16%20at%209.21.13%20AM.png)
 
 Sprint 1 : 
