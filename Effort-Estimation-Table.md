@@ -5,11 +5,13 @@ Sprint 1 :
 * Login
 * Apps Layout
 * Edit Profile
+
 Total Effort = 26
 
 Finished Backlog : 
 * Apps Layout
 * Login
+
 Effort = 13
 
 ---
@@ -17,4 +19,5 @@ Sprint 2 :
 * Manage Data
 * Edit Profile
 * Find Function
+
 Total Effort = 21
